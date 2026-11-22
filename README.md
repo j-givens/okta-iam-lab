@@ -5,7 +5,7 @@ This is a hands-on Identity & Access Management Lab I created within Okta for th
 >All users, data, and the company name are all fictional.
 
 ## Goal
-The goal of this lab is to gain insight on what it's like to handle the tasks that an IAM Analyst does everyday, while also gaining proficiency using a commonly used IdP. 
+The goal of this lab is to gain insight on what it's like to handle the tasks that an IAM Analyst does everyday, while also gaining proficiency using a commonly used IdP. In the future, I'd like to use this fictional company for other labs that I have in mind, such as automation or troubleshooting.
 
 ## What I used
 I used the Okta Integrator Free plan, which I signed up for using my student email. 
