@@ -1,2 +1,9 @@
-# okta-iam-lab
-Identity &amp; Access Management lab - SSO, MFA, User lifecycle for a fictional company.
+# OKTA IAM LAB: Deoxy Inc. 
+
+This is a hands-on Identity & Access Management Lab I created within Okta for the fictional company of 50 employees known as Deoxy Inc. In this lab, I worked on SSO through SAML & OIDC, MFA and access policies, JML lifecycle, log review, and a runbook for helpdesk. I created this as a risk-free environment to work on my skills, while also getting experience. 
+
+## Goal
+The goal of this lab is to gain insight on what it's like to handle the tasks that an IAM Analyst does everyday, while also gaining proficiency using a commonly used IdP. 
+
+## Environment
+Platform
