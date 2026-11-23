@@ -34,12 +34,12 @@ I've decided to leave the staged users as they are, as they're still able to exi
 ## Creating Groups
 With my 15 users, I created 5 groups and assigned the users to them.
 - dept-engineering
-  - Jose Edwards, George Ferro, Cleveland Lyle
+  - Jose Edwards, George Ferro, Cleveland Lyle, Victor Magnus
 - dept-finance
-  - Kelsey Clark, Bethany Goodin
+  - Kelsey Clark, Bethany Goodin, John Gresham
 - dept-support
-  - Linda Witt, Nancy Gift
+  - Linda Witt, Nancy Gift, Dorothy Ransom, Anthony Clark
 - dept-hr
-  - Jack Cornish
+  - Jack Cornish, Margaret Mooney, Helen Schweitzer
 - it-admins
   - Gary Adams
