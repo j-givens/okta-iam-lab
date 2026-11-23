@@ -1,4 +1,4 @@
-# OKTA IAM LAB: Deoxy Inc. 
+# OKTA IAM LAB: Deoxys Inc. 
 
 This is a hands-on Identity & Access Management Lab I created within Okta for the fictional company of 50 employees known as Deoxys Inc. In this lab, I worked on SSO through SAML & OIDC, MFA and access policies, JML lifecycle, log review, and a runbook for helpdesk. I created this as a risk-free environment to work on my skills, while also getting experience. 
 
