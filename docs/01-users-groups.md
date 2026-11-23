@@ -19,7 +19,7 @@ When I first imported the CSV, it failed because Okta couldn't find a login colu
 
 **User Limit**
 
-I planned on adding 15 users for the fictional company, however the Integrator Free Plan doesn't allow me to do so, and limits me to 10 active users instead. I decided to lower the number to 10 active users, and keep the others deactivated. After importing the CSV, 6 of the users became staged, and 9 of them became pending users. 
+I planned on adding 15 active users for the fictional company, however the Integrator Free Plan doesn't allow me to do so, and limits me to 10 active users instead. I decided to lower the number to 10 active users, and keep the others deactivated. After importing the CSV, 6 of the users became staged, and 9 of them became pending users. I'm still able to give roles & groups to staged users however, so this isn't a hassle.
 
 ## Decisions
 
