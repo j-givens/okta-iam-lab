@@ -13,5 +13,7 @@ Okta makes creating users very easy. Rather than manually putting in a user's fi
 I decided to activate all of them, since I planned to put every user under a specific group or role.
 
 ## What went wrong?
-**Missing login column** When I first imported the CSV, it failed because Okta couldn't find a login column, which I didn't add. To fix this, I added their emails along side their first and last name within the CSV.
-**User Limit** I planned on adding 15 users for the fictional company, however the Integrator Free Plan doesn't allow me to do so, and limits me to 10 active users instead. I decided to lower the number to 10 active users, and keep the others deactivated.
+**Missing login column** 
+When I first imported the CSV, it failed because Okta couldn't find a login column, which I didn't add. To fix this, I added their emails along side their first and last name within the CSV.
+**User Limit**
+I planned on adding 15 users for the fictional company, however the Integrator Free Plan doesn't allow me to do so, and limits me to 10 active users instead. I decided to lower the number to 10 active users, and keep the others deactivated.
