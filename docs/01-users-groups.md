@@ -25,7 +25,7 @@ I planned on adding 15 users for the fictional company, however the Integrator F
 
 **Test Users** 
 
-I'm going to be using Kelsey Clark (Finance) and Jose Edwards (Engineering) as test users. Each of these users will have their own password set and will be used for testing later. 
+I'm going to be using Kelsey Clark (Finance) and Jose Edwards (Engineering) as test users. Each of these users will have their own password set and will be used for testing later. Both of these users use MFA to login, by scanning a QR code from their phone using Okta Verify.
 
 **Staged Users**
 
