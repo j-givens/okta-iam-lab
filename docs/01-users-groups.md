@@ -9,7 +9,7 @@ As you can see, this company started out with no users, groups, or applications.
 This is the directory for the fictional company Deoxy Inc., with fake users assigned groups by department. All of the names were created using a fake name generator. The emails follow the format "firstname.lastname@deoxys-inc.example". Since this is a fictional company, the emails cannot belong to a real address.
 
 ## Import
-Okta makes creating users very easy. Rather than manually putting in a user's first and last name and adding them individually, I decided to import all of the users in a CSV file under Directory > People
+Okta makes creating users very easy. Rather than manually putting in a user's first and last name and adding them individually, I decided to import all of the users in a CSV file under Directory > People.
 I decided to activate all of them, since I planned to put every user under a specific group or role.
 
 ## What went wrong?
