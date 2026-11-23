@@ -30,3 +30,16 @@ I'm going to be using Kelsey Clark (Finance) and Jose Edwards (Engineering) as t
 **Staged Users**
 
 I've decided to leave the staged users as they are, as they're still able to exist and belong to groups. 
+
+## Creating Groups
+With my 15 users, I created 5 groups and assigned the users to them.
+- dept-engineering
+  - Jose Edwards, George Ferro, Cleveland Lyle
+- dept-finance
+  - Kelsey Clark, Bethany Goodin
+- dept-support
+  - Linda Witt, Nancy Gift
+- dept-hr
+  - Jack Cornish
+- it-admins
+  - Gary Adams
