@@ -12,6 +12,22 @@ This is the directory for the fictional company Deoxys Inc., with fake users ass
 Okta makes creating users very easy. Rather than manually putting in a user's first and last name and adding them individually, I decided to import all of the users in a CSV file under Directory > People.
 I decided to activate all of them, since I planned to put every user under a specific group or role.
 
+## Creating Groups
+With my 15 users, I created 5 groups and assigned the users to them.
+- dept-engineering
+  - Jose Edwards, George Ferro, Cleveland Lyle, Victor Magnus
+- dept-finance
+  - Kelsey Clark, Bethany Goodin, John Gresham
+- dept-support
+  - Linda Witt, Nancy Gift, Dorothy Ransom, Anthony Clark
+- dept-hr
+  - Jack Cornish, Margaret Mooney, Helen Schweitzer
+- it-admins
+  - Gary Adams
+ 
+After creating the groups and assigning the users to them, this is what it looks like
+(/screenshots/
+
 ## What went wrong?
 **Missing login column** 
 
@@ -31,15 +47,3 @@ I'm going to be using Kelsey Clark (Finance) and Jose Edwards (Engineering) as t
 
 I've decided to leave the staged users as they are, as they're still able to exist and belong to groups. 
 
-## Creating Groups
-With my 15 users, I created 5 groups and assigned the users to them.
-- dept-engineering
-  - Jose Edwards, George Ferro, Cleveland Lyle, Victor Magnus
-- dept-finance
-  - Kelsey Clark, Bethany Goodin, John Gresham
-- dept-support
-  - Linda Witt, Nancy Gift, Dorothy Ransom, Anthony Clark
-- dept-hr
-  - Jack Cornish, Margaret Mooney, Helen Schweitzer
-- it-admins
-  - Gary Adams
