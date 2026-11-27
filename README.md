@@ -9,3 +9,6 @@ The goal of this lab is to gain insight on what it's like to handle the tasks th
 
 ## What I used
 I used the Okta Integrator Free plan, which I signed up for using my student email. 
+
+## What's in here?
+- [Users and groups](docs/01-users-groups.md)
