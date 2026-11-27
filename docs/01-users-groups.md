@@ -26,7 +26,7 @@ With my 15 users, I created 5 groups and assigned the users to them.
   - Gary Adams
  
 After creating the groups and assigning the users to them, this is what it looks like
-(/screenshots/
+(/screenshots/okta-groups-created.png
 
 ## What went wrong?
 **Missing login column** 
