@@ -12,3 +12,4 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
 
 ## What's in here?
 - [Users and groups](docs/01-users-groups.md)
+- [SAML App](/docs/02-saml-app.md)
