@@ -1,1 +1,8 @@
 
+## PLANNED
+
+- OIDC App
+- JML Lifecycle
+- LOGS
+- ACCESS REVIEW
+- MFA RESET RUNBOOK
