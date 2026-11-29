@@ -26,4 +26,4 @@ The Name ID is how the application knows which user signed in. The user's email 
 As you can see, this shows that the permissions properly work, ensuring that people within the finance group have access to the app, and others do not.
 
 ## What went wrong?
-I made a slight mistake by not giving the finance group permission to the app at first. Other than that, this went smoothly.
+I made a slight mistake by not giving the finance group permission to the app initially. Other than that, this went smoothly.
