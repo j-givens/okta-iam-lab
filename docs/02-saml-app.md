@@ -5,8 +5,11 @@ After creating the users and groups, I decided to implement app and used a free 
 
 ## Settings
 **Sign-on method:** SAML 2.0
+
 **Name ID Format:** EmailAddress
+
 **Attributes sent:** email, firstname, lastname
+
 **Assigned to:** dept-finance
 
 The Name ID is how the application knows which user signed in. The user's email address is the form of identification that's used. This means that any email that isn't under the finance group cannot sign in.
