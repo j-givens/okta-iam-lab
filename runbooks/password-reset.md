@@ -21,9 +21,12 @@ This is how help desk will reset a forgotten password for an employee within Okt
 
 ## Log within ticket
 Who asked? 
+
 What did you check?
+
 What did you do? 
-when?
+
+When?
 
 ## Escalate
 Escalate if
