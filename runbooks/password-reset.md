@@ -1,6 +1,6 @@
 # Password Reset Runbook
 
-## Purpose
+# Purpose
 This is how help desk will reset a forgotten password for an employee within Okta. Identity checks are common, since this is a basic attack.
 
 ## Before resetting
