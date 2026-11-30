@@ -35,6 +35,7 @@ flowchart LR
     HR --> OKTA
     SUP --> OKTA
     IT --> OKTA
+```
 
     OKTA -- "SAML assertion" --> RSA SAML Test Service Provider
     FIN -. "assigned to app" .-> RSA SAML Test Service Provider
