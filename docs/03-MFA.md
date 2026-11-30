@@ -25,4 +25,6 @@ When Kelsey Clark signs in, she was asked to use a saved passkey from Windows He
 ![Second-factor prompt](../screenshots/finance-auth.png)
 
 **Failing Second Step**
+
 If Kelsey Clark were to fail authentication, she isn't permitted access.
+![Clark Failing Authentication](../screenshots/clark-denied.png)
