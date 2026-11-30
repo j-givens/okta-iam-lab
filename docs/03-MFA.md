@@ -23,3 +23,6 @@ As stated previously, finance get stricter rules due to the sensitive informatio
 ## Testing
 When Kelsey Clark signs in, she was asked to use a saved passkey from Windows Hello, or via phone or tablet. If she were to use a phone or tablet, she then scans a QR code with her phone, and is granted authorization through a biometric face scan. 
 ![Second-factor prompt](../screenshots/finance-auth.png)
+
+**Failing Second Step**
+If Kelsey Clark were to fail authentication, she isn't permitted access.
