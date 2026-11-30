@@ -28,18 +28,18 @@ Okta Integrator Free Plan
 **Active user limit** 
 
 The plan only allows for 10 active users. After importing 15, only 9 were activated, while the other 6 were staged. Staged users are still assigned groups, but cannot be used to test login. Every login test uses an active account.
-  -**No email automation:** I cannot do email automation since every email within this lab is fictional. 
+  - **No email automation:** I cannot do email automation since every email within this lab is fictional. 
 
 ## What I'd change
 In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed.
 
 ## What I learned
 
--**Okta Administration:** 
+- **Okta Administration:** 
 
 Creating users, groups, CSV import, app assignment
--**Single sign-on:** SAML 2.0, testing logins
+- **Single sign-on:** SAML 2.0, testing logins
 
--**MFA & Access Policy:** Stricter sign-on for accessing sensitive information
+- **MFA & Access Policy:** Stricter sign-on for accessing sensitive information
 
--**Group-based access control:** Access is given through department groups
+- **Group-based access control:** Access is given through department groups
