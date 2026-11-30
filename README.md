@@ -25,6 +25,7 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
 ## Limitations
 - **Platform:**
 Okta Integrator Free Plan
+
 **Active user limit** 
 
 The plan only allows for 10 active users. After importing 15, only 9 were activated, while the other 6 were staged. Staged users are still assigned groups, but cannot be used to test login. Every login test uses an active account.
