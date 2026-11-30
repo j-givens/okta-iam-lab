@@ -23,12 +23,14 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
   - A list of things I plan to implement in the future
 
 ## Limitations
-**Platform:**
+- **Platform:**
 Okta Integrator Free Plan
 **Active user limit** 
 
 The plan only allows for 10 active users. After importing 15, only 9 were activated, while the other 6 were staged. Staged users are still assigned groups, but cannot be used to test login. Every login test uses an active account.
-  - **No email automation:** I cannot do email automation since every email within this lab is fictional. 
+**No email automation** 
+
+I cannot do email automation since every email within this lab is fictional. 
 
 ## What I'd change
 In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed.
