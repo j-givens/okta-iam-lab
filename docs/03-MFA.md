@@ -1,7 +1,7 @@
 # 03 MFA / Access Policy
 
 ## Starting Point
-![App sign-in policies before my changes](../screenshots/03-policies-before.png)
+![App sign-in policies before my changes](../screenshots/policies-before.png)
 
 Before adding a new policy, Okta's default sign-in policy requires any two factors, which apply to all apps.
 
@@ -15,7 +15,7 @@ Due to the finance department having access to sensitive information, I decided 
 - **Catch-all rule:** Requires any two factors, re-authentication every sign-in
 
 After these changes, this is what the policy screen looks like.
-![App sign-in policies after](../screenshots/-policies-after.png)
+![App sign-in policies after](../screenshots/policies-after.png)
 
 ## Why?
 As stated previously, finance get stricter rules due to the sensitive information that they're able to access. They have access to payment & bankroll data, and potentially personal identity data, making their accounts a bigger target. Their default rules didn't include the strongest options, so I ensured that re-authentication takes place on every sign-in. 
