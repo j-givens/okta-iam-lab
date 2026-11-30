@@ -1,6 +1,6 @@
 # OKTA IAM LAB: Deoxys Inc. 
 
-This is a hands-on Identity & Access Management Lab I created within Okta for the fictional company of 15 employees known as Deoxys Inc. In this lab, I worked on SSO through SAML & OIDC, MFA and access policies, JML lifecycle, log review, and a runbook for helpdesk. I created this as a risk-free environment to work on my skills, while also getting experience. 
+This is a hands-on Identity & Access Management Lab I created within Okta for the fictional company of 15 employees known as Deoxys Inc. In this lab, I worked on SSO through SAML, MFA and access policies, and a password reset runbook for helpdesk. I created this as a risk-free environment to work on my skills, while also getting experience. 
 
 >All users, data, and the company name are all fictional.
 
@@ -31,4 +31,4 @@ The plan only allows for 10 active users. After importing 15, only 9 were activa
   -**No email automation:** I cannot do email automation since every email within this lab is fictional. 
 
 ## What I'd change
-In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed
+In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed.
