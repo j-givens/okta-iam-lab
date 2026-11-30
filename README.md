@@ -13,3 +13,30 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
 ## What's in here?
 - [Users and groups](docs/01-users-groups.md)
 - [SAML App](/docs/02-saml-app.md)
+- [MFA](/docs/03-MFA.md)
+- [Password Reset Runbook](password-reset.md)
+
+```mermaid
+flowchart LR
+    subgraph Directory["Deoxys Inc. directory (15 fake users)"]
+        ENG["dept-engineering"]
+        FIN["dept-finance"]
+        HR["dept-hr"]
+        SUP["dept-support"]
+        IT["it-admins"]
+    end
+
+    OKTA["Okta org<br/>Integrator Free Plan"]
+    APP["SAML Test Service Provider"]
+    POL["Strict Finance"]
+
+    ENG --> OKTA
+    FIN --> OKTA
+    HR --> OKTA
+    SUP --> OKTA
+    IT --> OKTA
+
+    OKTA -- "SAML assertion" --> RSA SAML Test Service Provider
+    FIN -. "assigned to app" .-> RSA SAML Test Service Provider
+    POL -. "sign-in policy" .-> RSA SAML Test Service Provider
+```
