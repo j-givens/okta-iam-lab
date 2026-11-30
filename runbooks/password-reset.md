@@ -20,7 +20,10 @@ This is how help desk will reset a forgotten password for an employee within Okt
 ![Reset Option](../screenshots/password-reset.png)
 
 ## Log within ticket
-Who asked? What did you check? What did you do? And when?
+Who asked? 
+What did you check?
+What did you do? 
+when?
 
 ## Escalate
 Escalate if
