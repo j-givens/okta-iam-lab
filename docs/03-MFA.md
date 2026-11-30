@@ -10,7 +10,7 @@ Due to the finance department having access to sensitive information, I decided 
 
 ## Strict Finance Rule
 - **Applies to:** dept-finance
-- **Requires:** Knowledge/Biometric Factor Types such as password, passkey (FIDO2 WebAuthn), or Okta Verify
+- **Requires:** Knowledge/Biometric Factor Types, such as password, passkey (FIDO2 WebAuthn), or Okta Verify
 - **Re-authentication:** Every sign-in
 - **Catch-all rule:** Requires any two factors, re-authentication every sign-in
 
