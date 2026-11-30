@@ -33,7 +33,7 @@ The plan only allows for 10 active users. After importing 15, only 9 were activa
 I cannot do email automation since every email within this lab is fictional. 
 
 ## What I'd change
-In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed.
+In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed. I'd also add device/network checks for finance, as well as a self-serve password reset.
 
 ## What I learned
 
