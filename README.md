@@ -23,8 +23,6 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
   - A list of things I plan to implement in the future
 
 ## Limitations
-- **Platform:**
-Okta Integrator Free Plan
 
 **Active user limit** 
 
