@@ -12,7 +12,23 @@ I used the Okta Integrator Free plan, which I signed up for using my student ema
 
 ## What's in here?
 - [Users and groups](docs/01-users-groups.md)
+  - 15 fictional users imported via CSV, sorted into 5 department groups
 - [SAML App](/docs/02-saml-app.md)
+  - Single sign-on app for finance that shows allowed and denied login
 - [MFA](/docs/03-MFA.md)
+  - Stricter policy for finance that asks for MFA after password (passkey/biometric) 
 - [Password Reset Runbook](password-reset.md)
+  - Helpdesk book that walks you through a password reset, and asks for identity before anything
 - [Planned Additions List](planned.md)
+  - A list of things I plan to implement in the future
+
+  ## Limitations
+  -**Platform:**
+  Okta Integrator Free Plan
+  -**Active user limit** 
+
+  The plan only allows for 10 active users. After importing 15, only 9 were activated, while the other 6 were staged. Staged users are still assigned groups, but cannot be used to test login. Every login test uses an active account.
+  -**No email automation:** I cannot do email automation since every email within this lab is fictional. 
+
+## What I'd change
+In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed
