@@ -32,3 +32,10 @@ The plan only allows for 10 active users. After importing 15, only 9 were activa
 
 ## What I'd change
 In a real setting, an HR system would be the source of truth for users/departments instead of a CSV. Okta would automatically update any information changed.
+
+## What I learned
+
+-**Okta Administration:** Creating users, groups, CSV import, app assignment
+-**Single sign-on:** SAML 2.0, testing logins
+-**MFA & Access Policy:** Stricter sign-on for accessing sensitive information
+-**Group-based access control:** Access is given through department groups
