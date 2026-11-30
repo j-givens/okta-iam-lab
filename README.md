@@ -37,9 +37,7 @@ In a real setting, an HR system would be the source of truth for users/departmen
 
 ## What I learned
 
-- **Okta Administration:** 
-
-Creating users, groups, CSV import, app assignment
+- **Okta Administration:** Creating users, groups, CSV import, app assignment
 - **Single sign-on:** SAML 2.0, testing logins
 
 - **MFA & Access Policy:** Stricter sign-on for accessing sensitive information
