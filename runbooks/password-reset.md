@@ -16,6 +16,22 @@ This is how help desk will reset a forgotten password for an employee within Okt
 4. Give the user the temporary password through an approved channel. Never send the password through email or chat.
 5. Make sure the user signs in and chooses a new password. Confirm it works.
 
+![Reset Option](../screenshots/password-reset.png)
+
+## Log within ticket
+Who asked? What did you check? What did you do? And when?
+
+## Escalate
+Escalate if
+- You cannot verify the person
+- Account sends several reset
+- They rush you to skip checks
+- It's an admin account
+
+
+## What I'd change
+
+I'm unable to send an email using Okta's free plan, so the temporary password is set by hand from the admin panel. A company would use self-service reset + MFA instead, making this process much easier.
 
 
    
